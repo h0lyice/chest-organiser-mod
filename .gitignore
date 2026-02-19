@@ -1,6 +1,7 @@
 .gradle/
 .vscode/
 build/
+bin/
 run/
 
 *.jar
