@@ -1,0 +1,24 @@
+{
+	"schemaVersion": 1,
+	"id": "chest-organiser",
+	"version": "${version}",
+	"name": "chest-organiser",
+	"description": "Client-side chest sorter.",
+	"authors": [
+		"h0lyice"
+	],
+	"contact": {},
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"h0lyice.chestorganiser.ChestOrganiserClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.15.11",
+		"fabric-api": "*",
+		"minecraft": "~1.20.4",
+		"java": ">=17"
+	}
+}
